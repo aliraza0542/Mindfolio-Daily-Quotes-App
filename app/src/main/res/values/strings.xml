@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Mindfolio</string>
+    <string name="app_title">Mindfolio</string>
+    <string name="menu_icon">Menu</string>
+    <string name="profile_image">Profile</string>
+    <string name="quote_mark">❝</string>
+    <string name="refresh_button">Refresh</string>
+    <string name="generate_new_button">Generate New</string>
+    <string name="home_button">Home</string>
+    <string name="daily_nav">Daily</string>
+    <string name="library_nav">Library</string>
+    <string name="sample_quote">The only way to make sense out of change is to plunge into it, move with it, and join the dance.</string>
+    <string name="sample_author">— Alan Watts</string>
+    <string name="author_prefix">— %s</string>
+
+    <string-array name="quote_categories">
+        <item>All</item>
+        <item>Love</item>
+        <item>Motivation</item>
+        <item>Reading</item>
+        <item>Daily Life</item>
+        <item>Friendship</item>
+        <item>Success</item>
+        <item>Self-Confidence</item>
+        <item>Deep</item>
+    </string-array>
+
+</resources>
