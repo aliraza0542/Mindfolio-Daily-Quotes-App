@@ -45,7 +45,7 @@ Users can navigate to the **Library** section to explore quotes by category. Sel
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/your-repository-name.git
+git clone https://github.com/aliraza0542/Mindfolio-Daily-Quotes-App.git
 ```
 
 2. Open the project in **Android Studio**
